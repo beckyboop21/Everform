@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everform | Workout Generator</title>
+    <link rel="icon" href="images/everform-icon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="images/everform-primary.svg" alt="Everform logo" class="logo-img" width="120" height="60">
+                <div class="brand-text">
+                    <span class="site-name">Everform</span>
+                    <span class="tagline">Strength in Every Season.</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="creativity.html" class="active" aria-current="page">Workout Generator</a></li>
+                </ul>
+            </nav>
+
+            <a href="register.html" class="btn btn-primary header-cta">Join Now</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Page 3: Interactive Feature</p>
+                <h1>Workout of the Day Generator</h1>
+                <p>Pick your focus, difficulty, and available time below, then generate a custom Everform session powered by JavaScript.</p>
+            </div>
+        </section>
+
+        <section class="generator-section">
+            <div class="container generator-grid">
+                <div class="generator-card">
+                    <h2>Customize Your Session</h2>
+
+                    <div class="form-field">
+                        <label for="workoutFocus">Workout Focus</label>
+                        <select id="workoutFocus">
+                            <option value="strength">Full-Body Strength</option>
+                            <option value="cardio">Cardio &amp; Conditioning</option>
+                            <option value="mobility">Mobility &amp; Recovery</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="workoutLevel">Difficulty Level</label>
+                        <select id="workoutLevel">
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="workoutDuration">Duration: <span id="durationValue">30</span> minutes</label>
+                        <input type="range" id="workoutDuration" min="15" max="60" step="5" value="30">
+                    </div>
+
+                    <button type="button" id="generateBtn" class="btn btn-primary btn-block">Generate Workout</button>
+                    <!-- Generator Action Controls -->
+                    <div class="generator-actions">
+                        <button type="button" id="shuffleBtn" class="btn btn-secondary">Shuffle</button>
+                        <button type="button" id="copyBtn" class="btn btn-secondary">Copy Routine</button>
+                        <button type="button" id="darkModeBtn" class="btn btn-secondary" aria-pressed="false">Dark Card Mode</button>
+                    </div>
+                    <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+
+                    <!-- Weekly Goal Tracker -->
+                    <div class="goal-tracker" aria-label="Weekly workout goal tracker">
+                        <div class="goal-header">
+                            <span id="goalLabel">Weekly Goal: 0 / 4 sessions</span>
+                            <button type="button" id="logSessionBtn" class="btn btn-small">Log Completed</button>
+                        </div>
+                        <div class="goal-bar">
+                            <div id="goalProgress" class="goal-progress"></div>
+                        </div>
+                    </div>
+                    <div id="workoutResult" class="workout-result" aria-live="polite">
+                        <h3>Your workout will appear here</h3>
+                        <p>Click <strong>Generate Workout</strong> to get a randomized Everform routine.</p>
+                    </div>
+                </div>
+
+                <aside class="generator-side">
+                    <figure class="side-figure">
+                        <img src="images/gym-floor.jpg" alt="Open Everform gym floor with treadmills and large windows" class="side-img">
+                        <figcaption>Every routine pairs easily with our open floor equipment or can be done at home.</figcaption>
+                    </figure>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Everform. All rights reserved.</p>
+            <div class="image-credits">
+                <strong>Image Credits (Workout Generator):</strong>
+                <ul>
+                    <li><a href="https://unsplash.com/photos/modern-gym-with-treadmills-and-large-windows-uYnHRrm63uo" target="_blank" rel="noopener">Gym floor photo</a> on Unsplash</li>
+                    <li>Everform logo &amp; Sol mark created for Everform (custom SVG).</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everform | Register</title>
+    <link rel="icon" href="images/everform-icon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="images/everform-primary.svg" alt="Everform logo" class="logo-img" width="120" height="60">
+                <div class="brand-text">
+                    <span class="site-name">Everform</span>
+                    <span class="tagline">Strength in Every Season.</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="register.html" class="active" aria-current="page">Register</a></li>
+                    <li><a href="creativity.html">Workout Generator</a></li>
+                </ul>
+            </nav>
+
+            <a href="creativity.html" class="btn btn-primary header-cta">Try Generator</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Page 2: Registration</p>
+                <h1>Registration Page</h1>
+                <p>Complete the form below to start your Everform membership. All required fields are marked with an asterisk (*).</p>
+            </div>
+        </section>
+
+        <!-- Form Section: Grouped with fieldset and legend for accessibility and clear structure -->
+        <section class="register-section">
+            <div class="container register-grid">
+                <div class="form-logo-row">
+                    <img src="images/everform-primary.svg" alt="Everform logo" class="form-logo-img">
+                    <div>
+                      <p class="eyebrow">Member Onboarding</p>
+                      <p class="form-logo-caption">Strength in Every Season</p>
+                    </div>
+                  </div>
+                <div class="form-card">
+                    <!-- Registration form uses novalidate so custom JavaScript validation handles all error messages -->
+                    <form id="registrationForm" novalidate>
+                        <fieldset class="form-group-set">
+                            <legend>Personal Information</legend>
+
+                            <div class="form-field">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="e.g., Jordan Rivera" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="e.g., jordan@example.com" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="e.g., 718-555-0194" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="age">Age *</label>
+                                <input type="number" id="age" name="age" min="16" max="100" placeholder="e.g., 28" required>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form-group-set">
+                            <legend>Membership Details</legend>
+
+                            <div class="form-field">
+                                <label for="membershipType">Membership Type *</label>
+                                <select id="membershipType" name="membershipType" required>
+                                    <option value="">-- Select a plan --</option>
+                                    <option value="basic">Basic ($45/month)</option>
+                                    <option value="premium">Premium ($75/month)</option>
+                                    <option value="student">Student ($35/month)</option>
+                                    <option value="family">Family ($120/month)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="startDate">Preferred Start Date *</label>
+                                <input type="date" id="startDate" name="startDate" required>
+                            </div>
+
+                            <div class="form-field">
+                                <span class="field-label">Preferred Workout Time *</span>
+                                <div class="radio-group">
+                                    <label class="radio-option" for="timeMorning">
+                                        <input type="radio" id="timeMorning" name="workoutTime" value="morning">
+                                        Morning (6 AM – 11 AM)
+                                    </label>
+                                    <label class="radio-option" for="timeAfternoon">
+                                        <input type="radio" id="timeAfternoon" name="workoutTime" value="afternoon">
+                                        Afternoon (12 PM – 4 PM)
+                                    </label>
+                                    <label class="radio-option" for="timeEvening">
+                                        <input type="radio" id="timeEvening" name="workoutTime" value="evening">
+                                        Evening (5 PM – 9 PM)
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="goals">Fitness Goals *</label>
+                                <textarea id="goals" name="goals" rows="4" placeholder="Tell us about your mobility, strength, or recovery goals..."></textarea>
+                            </div>
+
+                            <div class="form-field checkbox-field">
+                                <label class="checkbox-label" for="terms">
+                                    <input type="checkbox" id="terms" name="terms">
+                                    I agree to the Terms and Privacy Policy. *
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div id="formMessage" class="form-message" role="alert" aria-live="polite">
+                            Messages will appear in this box after you submit the form.
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                    </form>
+                </div>
+
+                <aside class="register-side">
+                    <figure class="side-figure">
+                        <img src="images/recovery.jpg" alt="Group of people doing yoga and recovery stretching outdoors" class="side-img">
+                        <figcaption>Every membership includes a complimentary movement screen on day one.</figcaption>
+                    </figure>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Membership Plans Table -->
+        <section class="plans-section">
+            <div class="container">
+                <h2>Membership Plans &amp; Policies</h2>
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Plan</th>
+                                <th scope="col">Monthly Price</th>
+                                <th scope="col">What's Included</th>
+                                <th scope="col">Cancellation Policy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Basic</th>
+                                <td>$45</td>
+                                <td>Open gym floor access &amp; locker rooms</td>
+                                <td>Cancel anytime with 15 days' notice</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Premium</th>
+                                <td>$75</td>
+                                <td>Open gym, unlimited classes &amp; infrared sauna</td>
+                                <td>Cancel anytime with 15 days' notice</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Student</th>
+                                <td>$35</td>
+                                <td>Open gym &amp; 2 weekly mobility classes (valid ID)</td>
+                                <td>Flexible semester pause or cancel</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Family</th>
+                                <td>$120</td>
+                                <td>Full Premium access for up to 3 household members</td>
+                                <td>Cancel anytime with 30 days' notice</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Everform. All rights reserved.</p>
+            <div class="image-credits">
+                <strong>Image Credits (Register):</strong>
+                <ul>
+                    <li><a href="https://unsplash.com/photos/group-of-people-doing-yoga-outdoors-dGXVXaaVio4" target="_blank" rel="noopener">Recovery photo</a> on Unsplash</li>
+                    <li>Everform logo &amp; Sol mark created for Everform (custom SVG).</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
