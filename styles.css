@@ -744,10 +744,16 @@ address {
         height: 100%;
     }
     .footer-inner {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+.image-credits {
+    max-width: 36rem;
+    text-align: left;
+}
 }
 .data-table tbody tr.is-today,
 .hours-table tbody tr.is-today {
